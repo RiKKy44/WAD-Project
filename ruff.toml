@@ -1,0 +1,4 @@
+extend-exclude = ["migrations"]
+line-length = 100
+[lint]
+select = ["E","W","F","DJ","B"]
